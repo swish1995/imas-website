@@ -3,7 +3,7 @@ import Layout from '@/layouts/Layout.astro';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Separator } from '@/components/ui/separator';
-import { PATENT_STATUS, PATENT_NUMBER_LABEL } from '@/lib/patent';
+import { PATENT_STATUS, PATENT_NUMBER_LABEL, PATENT_TITLE, PATENT_REG_DATE, PATENT_APP_NUMBER } from '@/lib/patent';
 ---
 
 <Layout title="연락처 - IMAS">
@@ -124,8 +124,22 @@ import { PATENT_STATUS, PATENT_NUMBER_LABEL } from '@/lib/patent';
             {PATENT_STATUS} · {PATENT_NUMBER_LABEL}
           </p>
           <p class="mt-2 text-sm text-muted-foreground">
-            IMAS의 영상 기반 자세 분석 및 인체공학 평가 기술은 특허 출원을 완료하여 심사가 진행 중입니다.
+            IMAS의 영상 기반 자세 분석 및 인체공학 평가 기술은 특허 등록이 완료되었습니다.
           </p>
+          <dl class="mt-4 space-y-1.5 text-sm">
+            <div class="flex gap-2">
+              <dt class="shrink-0 text-muted-foreground">발명의 명칭</dt>
+              <dd class="font-medium text-foreground">{PATENT_TITLE}</dd>
+            </div>
+            <div class="flex gap-2">
+              <dt class="shrink-0 text-muted-foreground">등록일</dt>
+              <dd class="font-medium text-foreground">{PATENT_REG_DATE}</dd>
+            </div>
+            <div class="flex gap-2">
+              <dt class="shrink-0 text-muted-foreground">출원번호</dt>
+              <dd class="font-medium text-foreground">{PATENT_APP_NUMBER}</dd>
+            </div>
+          </dl>
         </CardContent>
       </Card>
     </div>
